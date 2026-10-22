@@ -40,10 +40,12 @@ remotes::install_github("https://github.com/InseeFrLab/etudes.pdf")
 - hy-dro-gen:0.1.1, sa dépendance transitive est également embarquée aux mêmes emplacements.
 
 
-2. ![ouvrir_projet_avec_lecteur_lettre](ouvrir_projet_lecteur_lettre.png)
+2. 
 Il faut toujours créer son projet RStudio via la lettre de lecteur mappée (ex. `U:`) et jamais via le chemin réseau (`\\pd_aus_ESP_U\...`) ou `~`.
 
 Pour vérifier, lancer la commande `pwd` dans le terminal, cela doit afficher quelque chose du type  `/u/votre_dossier` ... et pas `//pd_aus_ESP_U/...`
 
 Si jamais cela n'est pas fait, le `quarto render` ne fonctionnera pas depuis RStudio, mais il restera possible via un Terminal ouvert dans le dossier du projet (via `git bash here` par exemple.)
+
+![ouvrir_projet_avec_lecteur_lettre](ouvrir_projet_lecteur_lettre.png)
 

@@ -69,6 +69,7 @@ Il est possible de surcharger ces valeurs en précisant les valeurs souhaitées:
 ```
 
 ------------------------------------------------------------------------
+
 ### Ajout de lien vers les définitions
 Il est possible d'ajouter des liens, dans le corps du texte, qui pointent vers les définitions. Il faut modifier les fichiers .qmd en ajoutant une balise près d'un #link:
 

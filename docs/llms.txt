@@ -33,32 +33,47 @@ Sur POSTE, il est aussi possible de l’installer depuis github:
 remotes::install_github("https://github.com/InseeFrLab/etudes.pdf")
 ```
 
-- Lancer la fonction
+- Après un
+  [`library(etudes.pdf)`](https://inseefrlab.github.io/etudes.pdf),
+  lancer la fonction
   [`install_insee_flash_typst()`](https://inseefrlab.github.io/etudes.pdf/reference/install_insee_flash_typst.md)
   pour installer l’extension typst dédiée aux Insee Flash ou
   [`install_insee_analyses_typst()`](https://inseefrlab.github.io/etudes.pdf/reference/install_insee_analyses_typst.md)
-  pour installer l’extension typst des Insee Analyses: un dossier
-  `\_extensions` est créé.
+  pour installer l’extension typst des Insee Analyses : un dossier
+  `\_extensions` est créé et le fichier modèle (`if157.qmd` ou
+  `ia144.qmd`) est automatiquement déplacé à la racine du projet. Mettre
+  `deplacer_exemple = FALSE` à ces fonctions pour ne pas déplacer le
+  fichier modèle.
 
-- déplacer le fichier modèle `if157.qmd` ou `ia144.qmd`du dossier
-  `\_extensions/insee-flash` ou `\_extensions/insee-analyses` vers la
-  racine puis lancer `quarto render if157.qmd` ou
-  `quarto render ia144.qmd`pour générer le pdf.
+- Lancer `quarto render if157.qmd` ou `quarto render ia144.qmd` pour
+  générer le pdf.
 
-- modifier le fichier `if157.qmd` ou `ia144.qmd`en fonction de vos
-  besoins et lancer `quarto render if157.qmd` ou
-  `quarto render ia144.qmd`pour régenerer le pdf.
+### Remarques pour AUS
 
-### Remarque pour AUS
-
-AUS étant coupé d’internet, il a été nécessaire d’embarquer la librairie
-Meander dans le package R:
+1.  AUS étant coupé d’internet, il a été nécessaire d’embarquer la
+    librairie Meander dans le package R:
 
 - meander:0.4.1 est embarqué dans
   `insee_analayses/typst/packages/preview/` et
   `insee-flash/typst/packages/preview/`
 - hy-dro-gen:0.1.1, sa dépendance transitive est également embarquée aux
   mêmes emplacements.
+
+2.  Il faut toujours créer son projet RStudio via la lettre de lecteur
+    mappée (ex. `U:`) et jamais via le chemin réseau
+    (`\\pd_aus_ESP_U\...`) ou `~`.
+
+Pour vérifier, lancer la commande `pwd` dans le terminal, cela doit
+afficher quelque chose du type `/u/votre_dossier` … et pas
+`//pd_aus_ESP_U/...`
+
+Si jamais cela n’est pas fait, le `quarto render` ne fonctionnera pas
+depuis RStudio, mais il restera possible via un Terminal ouvert dans le
+dossier du projet (via `git bash here` par exemple.)
+
+![ouvrir_projet_avec_lecteur_lettre](ouvrir_projet_lecteur_lettre.png)
+
+ouvrir_projet_avec_lecteur_lettre
 
 # Index du paquet
 

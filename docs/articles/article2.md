@@ -74,6 +74,23 @@ souhaitées:
 
 ------------------------------------------------------------------------
 
+### Ajout de lien vers les définitions
+
+Il est possible d’ajouter des liens, dans le corps du texte, qui
+pointent vers les définitions. Il faut modifier les fichiers .qmd en
+ajoutant une balise près d’un \#link:
+
+Dans le corps du texte:
+
+Avec des \#link()\[*soldes naturels*\] en bernes, …
+
+Dans la définition:
+
+*Solde naturel* : différence entre le nombre de naissances et le nombre
+de décès enregistrés au cours d’une période.
+
+------------------------------------------------------------------------
+
 ### Exposants:
 
 - chapo: caractere special d’exposant U1D49 pour le “e” et U02B3 pour le

@@ -21,7 +21,7 @@
 
     <a class="navbar-brand me-2" href="index.html">etudes.pdf</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.1.2</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.1.3</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -79,9 +79,8 @@
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"https://github.com/InseeFrLab/etudes.pdf"</span><span class="op">)</span></span></code></pre></div>
 <ul>
-<li><p>Après un <code><a href="https://inseefrlab.github.io/etudes.pdf">library(etudes.pdf)</a></code>, Lancer la fonction <code><a href="reference/install_insee_flash_typst.html">install_insee_flash_typst()</a></code> pour installer l’extension typst dédiée aux Insee Flash ou <code><a href="reference/install_insee_analyses_typst.html">install_insee_analyses_typst()</a></code> pour installer l’extension typst des Insee Analyses: un dossier <code>\_extensions</code> est créé.</p></li>
-<li><p>déplacer le fichier modèle <code>if157.qmd</code> ou <code>ia144.qmd</code>du dossier <code>\_extensions/insee-flash</code> ou <code>\_extensions/insee-analyses</code> vers la racine puis lancer <code>quarto render if157.qmd</code> ou <code>quarto render ia144.qmd</code>pour générer le pdf.</p></li>
-<li><p>modifier le fichier <code>if157.qmd</code> ou <code>ia144.qmd</code>en fonction de vos besoins et lancer <code>quarto render if157.qmd</code> ou <code>quarto render ia144.qmd</code>pour régenerer le pdf.</p></li>
+<li><p>Après un <code><a href="https://inseefrlab.github.io/etudes.pdf">library(etudes.pdf)</a></code>, lancer la fonction <code><a href="reference/install_insee_flash_typst.html">install_insee_flash_typst()</a></code> pour installer l’extension typst dédiée aux Insee Flash ou <code><a href="reference/install_insee_analyses_typst.html">install_insee_analyses_typst()</a></code> pour installer l’extension typst des Insee Analyses : un dossier <code>\_extensions</code> est créé et le fichier modèle (<code>if157.qmd</code> ou <code>ia144.qmd</code>) est automatiquement déplacé à la racine du projet. Mettre <code>deplacer_exemple = FALSE</code> à ces fonctions pour ne pas déplacer le fichier modèle.</p></li>
+<li><p>Lancer <code>quarto render if157.qmd</code> ou <code>quarto render ia144.qmd</code> pour générer le pdf.</p></li>
 </ul>
 </div>
 <div class="section level3">

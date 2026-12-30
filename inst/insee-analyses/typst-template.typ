@@ -25,7 +25,7 @@
 // hauteur des lignes et ne décale donc pas le texte qui suit.
 // dy = décalage vertical optionnel en pt (défaut : centré sur la ligne).
 #let pt-insee(dy: -2.3pt) = h(0.2em) + box(height: 0pt, width: 0.5em, place(center + horizon, dy: dy,
-  text(fill: R3, weight: "bold", size: 28pt)[#sym.dot.c]))
+  text(fill: R4, weight: "bold", size: 28pt)[#sym.dot.c]))
 
 // Triangle décoratif des titres de niveau 2.
 #let mytriangle(b, s) = box(  baseline: b, text(size: s)[#sym.triangle.filled.r])

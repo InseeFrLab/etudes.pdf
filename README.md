@@ -25,11 +25,9 @@ Sur POSTE, il est aussi possible de l'installer depuis github:
 remotes::install_github("https://github.com/InseeFrLab/etudes.pdf")
 ```
 
--   Après un `library(etudes.pdf)`, Lancer la fonction `install_insee_flash_typst()` pour installer l'extension typst dédiée aux Insee Flash ou `install_insee_analyses_typst()` pour installer l'extension typst des Insee Analyses: un dossier `\_extensions` est créé.
+-   Après un `library(etudes.pdf)`, lancer la fonction `install_insee_flash_typst()` pour installer l'extension typst dédiée aux Insee Flash ou `install_insee_analyses_typst()` pour installer l'extension typst des Insee Analyses : un dossier `\_extensions` est créé et le fichier modèle (`if157.qmd` ou `ia144.qmd`) est automatiquement déplacé à la racine du projet. Mettre `deplacer_exemple = FALSE` à ces fonctions pour ne pas déplacer le fichier modèle.
 
--   déplacer le fichier modèle `if157.qmd` ou `ia144.qmd`du dossier `\_extensions/insee-flash` ou `\_extensions/insee-analyses` vers la racine puis lancer `quarto render if157.qmd` ou `quarto render ia144.qmd`pour générer le pdf.
-
--   modifier le fichier `if157.qmd` ou `ia144.qmd`en fonction de vos besoins et lancer `quarto render if157.qmd` ou `quarto render ia144.qmd`pour régenerer le pdf.
+-   Lancer `quarto render if157.qmd` ou `quarto render ia144.qmd` pour générer le pdf.
 
 
 ### Remarques pour AUS

@@ -4,8 +4,22 @@
 \alias{install_insee_flash_typst}
 \title{install_insee_flash_typst}
 \usage{
-install_insee_flash_typst()
+install_insee_flash_typst(deplacer_exemple = TRUE)
+}
+\arguments{
+\item{deplacer_exemple}{Logique. Si \code{TRUE} (valeur par défaut), le
+fichier d'exemple \code{.qmd} est déplacé du dossier \verb{_extensions} vers la
+racine du projet (s'il existe déjà à la racine, il est conservé tel
+quel). Si \code{FALSE}, il reste dans \verb{_extensions}.}
+}
+\value{
+\code{NULL}, appelé pour ses effets de bord.
 }
 \description{
-Prepare un fichier insee flash pdf à partir d'un fichier .qmd
+Prépare un fichier Insee Flash PDF à partir d'un fichier .qmd
+}
+\details{
+Installe l'extension Typst dédiée aux Insee Flash dans \verb{_extensions/}.
+Par défaut, le fichier d'exemple \code{.qmd} est déplacé à la racine du
+projet afin qu'il soit directement utilisable.
 }

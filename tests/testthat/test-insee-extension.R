@@ -60,7 +60,7 @@ test_that("Les métadonnées d'extension 'Insee Flash' sont valides", {
   yml_path <- here("inst/insee-flash/_extension.yml")
   yml <- yaml::read_yaml(yml_path)
 
-  expect_equal(yml$title, "Insee Typst")
+  expect_equal(yml$title, "Insee Flash Typst 2 colonnes")
   expect_true("typst" %in% names(yml$contributes$formats))
 })
 

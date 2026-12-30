@@ -13,6 +13,7 @@ négativement à la démographie ligérienne."
 chapo_taille: 12
 texte_taille: 8
 titre_taille: 9
+titre_principal_taille: 19
 bloc_texte_taille: 7
 auteurs: "David Morineau, Samuel Trivière (Insee)"
 surtitre: "MORPHOLOGIE DES TERRITOIRES ET INTERACTIONS" # mettre "" si pas de surtitre

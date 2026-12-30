@@ -21,9 +21,11 @@
 // =============================================================================
 
 // Fonction pour le point median INSEE
-// Valeur par défaut : dy = -1.7em (point final).
-#let pt-insee(dy: -1.7em) = h(0.2em) + box(height: 0pt, width: 0.5em, {
-  move(    dy: dy,    text(fill: R4, weight: "bold", size: 28pt)[#sym.dot.c]  )})
+// Le point est placé hors du flux (place) : il ne participe pas à la
+// hauteur des lignes et ne décale donc pas le texte qui suit.
+// dy = décalage vertical optionnel en pt (défaut : centré sur la ligne).
+#let pt-insee(dy: -2.3pt) = h(0.2em) + box(height: 0pt, width: 0.5em, place(center + horizon, dy: dy,
+  text(fill: R3, weight: "bold", size: 28pt)[#sym.dot.c]))
 
 // Triangle décoratif des titres de niveau 2.
 #let mytriangle(b, s) = box(  baseline: b, text(size: s)[#sym.triangle.filled.r])
@@ -96,6 +98,7 @@
   chapo_taille: none,
   texte_taille: none,
   titre_taille: none,
+  titre_principal_taille: none,
   bloc_texte_taille: none,
   logo_insee_header: none,
   logo_x: none,
@@ -259,7 +262,7 @@ set page(
    box(height: 25mm, width: 100%)[
     #set text(size: 12pt, weight: "regular", fill:B6 )
     #block(below: 4mm,surtitre)
-    #set text(weight: "extrabold", size: 15pt, fill:black)
+    #set text(weight: "extrabold", titre_principal_taille * 1pt, fill:black)
     #block(title)
   ]
   )
@@ -275,7 +278,7 @@ move(dx: -15mm)[
   )[
     #align(right + horizon)[
       #text(fill: R4, weight: "bold", size: 12pt)[
-      #collection #pt-insee(dy: -0.3em) n° #numero #pt-insee(dy: -0.3em) #date_publication
+      #collection #pt-insee() n° #numero #pt-insee() #date_publication
     ]
   ]
 ]

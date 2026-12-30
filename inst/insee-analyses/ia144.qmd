@@ -10,6 +10,7 @@ région, les établissements s’installent de façon plus dispersée qu’aille
 chapo_taille: 10
 texte_taille: 8
 titre_taille: 9
+titre_principal_taille: 15
 bloc_texte_taille: 7
 partenaire: "Cette étude est réalisée dans le cadre d'un partenariat entre l'Insee et la direction régionale de l'Environnement, de l'Aménagement du territoire et du Logement (Dreal)."
 logo_partenaire: "_extensions/insee-analyses/resources/images/logo-partenaire.png"
